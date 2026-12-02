@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bakery Tools Catalog (PHP ₱) | Panadero Pro</title>
+  <meta name="description" content="Browse 10+ professional bakery tools priced in Philippine Pesos. Mixers, bannetons, thermometers, cake turntables, and more." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">Panadero<span>Pro</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Bakery Tools</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="cart-btn" class="cart-trigger">🛒 Cart (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="catalog-header">
+        <div>
+          <h1>Bakery Tools & Equipment</h1>
+          <p>All prices are listed in Philippine Pesos (₱). Pay securely via GCash.</p>
+        </div>
+        <div class="catalog-controls">
+          <input type="text" id="search-input" placeholder="Search tools (e.g., mixer, scale)..." aria-label="Search bakery tools" />
+          <select id="category-filter" aria-label="Filter by category">
+            <option value="all">All Categories</option>
+            <option value="Mixing & Prep">Mixing & Prep</option>
+            <option value="Bread & Dough">Bread & Dough</option>
+            <option value="Cake Decorating">Cake Decorating</option>
+            <option value="Bakeware & Ovens">Bakeware & Ovens</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="products-grid" class="product-grid"></div>
+    </div>
+  </main>
+
+  <div id="global-modals"></div>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
