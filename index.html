@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panadero Pro | Premium Bakery Tools & Equipment Philippines</title>
+  <meta name="description" content="Shop professional bakery tools, stand mixers, proofing baskets, and baking pans in the Philippines. Fast delivery and secure GCash checkout." />
+  <meta name="keywords" content="bakery tools Philippines, baking supplies Tagum, stand mixer PHP, sourdough proofing basket, cake turntable" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://your-domain.vercel.app/index.html" />
+  
+  <!-- Open Graph for Social Media -->
+  <meta property="og:title" content="Panadero Pro | Bakery Tools & Equipment" />
+  <meta property="og:description" content="Commercial and home baking tools priced in Philippine Pesos (₱)." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts & External Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- JSON-LD Structured Data for Google SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Panadero Pro Bakery Supply",
+    "description": "Online store for professional bakery tools and baking equipment in the Philippines.",
+    "currenciesAccepted": "PHP",
+    "paymentAccepted": "GCash",
+    "areaServed": "PH"
+  }
+  </script>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">Panadero<span>Pro</span></a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Bakery Tools</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="cart-btn" class="cart-trigger" aria-label="Open Cart">
+          🛒 Cart (<span id="cart-count">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">🇵🇭 Nationwide Delivery • GCash Accepted</span>
+        <h1>Precision Tools for Passionate Bakers.</h1>
+        <p>Equip your kitchen or commercial bakeshop with heavy-duty stainless steel tools, artisan sourdough gear, and reliable mixers priced honestly in Pesos.</p>
+        <div class="hero-cta">
+          <a href="products.html" class="btn btn-primary">Shop Bakery Tools</a>
+          <a href="about.html" class="btn btn-secondary">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="Artisan bread and professional bakery tools" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Preview -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Bestselling Bakery Equipment</h2>
+        <a href="products.html" class="link-arrow">View All 10+ Tools →</a>
+      </div>
+      <div id="featured-grid" class="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Customer Testimonials & Reviews -->
+  <section class="section bg-warm">
+    <div class="container">
+      <div class="section-header center">
+        <h2>Trusted by Filipino Bakers</h2>
+        <p>Verified reviews from home bakers, pastry chefs, and café owners.</p>
+      </div>
+      <div class="testimonials-grid" id="testimonials-list">
+        <article class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The heavy-duty dough scraper and rattan banneton elevated my sourdough crumb immediately. Super smooth GCash checkout!"</p>
+          <div class="reviewer">
+            <strong>Clarissa M.</strong>
+            <span>Home Sourdough Baker, Davao City</span>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Ordered 4 perforated French baguette trays and digital scales for our bakery expansion. Solid stainless steel build."</p>
+          <div class="reviewer">
+            <strong>Chef Marco R.</strong>
+            <span>Owner, Boulangerie del Sur</span>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The aluminum cake turntable spins like butter. Best local supplier for reliable baking tools in the Philippines."</p>
+          <div class="reviewer">
+            <strong>Janine T.</strong>
+            <span>Custom Cake Artist, Cebu</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>PanaderoPro</h3>
+        <p>Supplying commercial-grade bakery tools across the Philippines.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="products.html">Shop Catalog</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact & Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer & AI Assistant Containers (Injected/Managed via JS) -->
+  <div id="global-modals"></div>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
